@@ -1,6 +1,6 @@
 [tools]
-node = "26.13.1" # Includes npm 11.20.0; keep Dockerfile aligned.
-"github:docker/compose" = "5.8.0"
+node = "26.14.0" # Includes npm 11.21.3; keep Dockerfile aligned.
+"github:docker/compose" = "5.8.1"
 
 [tasks.setup]
 description = "Prepare local env, install locked dependencies, generate Prisma and point the app at the shared prod replica (no data load)"
