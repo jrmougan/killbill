@@ -1,5 +1,5 @@
 [tools]
-node = "26.14.0" # Includes npm 11.21.3; keep Dockerfile aligned.
+node = "26.15.0" # Includes npm 11.21.3; keep Dockerfile aligned.
 "github:docker/compose" = "5.8.1"
 
 [tasks.setup]
