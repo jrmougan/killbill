@@ -55,6 +55,6 @@
   },
   "overrides": {
     "mariadb": "3.5.5",
-    "effect": "3.22.6"
+    "effect": "4.2.1"
   }
 }
